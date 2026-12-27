@@ -1,0 +1,7 @@
+name: sukuna-mod
+displayName: Sukuna Abilities
+author: You
+description: Server-authoritative Sukuna abilities for multiplayer.
+version: "1.0"
+minGameVersion: "146"
+hidden: false
